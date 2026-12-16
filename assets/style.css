@@ -652,12 +652,6 @@ html:has(.lb[open]) { overflow: hidden; }
 .bar .btn { min-height: 48px; padding: 0 18px; gap: 10px; letter-spacing: 1px; font-size: 12px; }
 .bar .btn-ic { width: 20px; height: 20px; }
 
-/* встроенный браузер */
-.inapp { position: relative; z-index: 10; display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 8px 14px; padding: 10px 14px; background: var(--dark); color: #fff; font-size: 13px; text-align: center; }
-.inapp b { color: #ffe39a; }
-.inapp button { min-height: 36px; padding: 0 14px; border: 0; border-radius: 6px; background: #fec85a; color: var(--gold-dk); font: 600 12px/1 var(--f-body); cursor: pointer; transition: filter .2s var(--ease); }
-.inapp button:hover { filter: brightness(1.08); }
-
 /* планшет */
 @media (max-width: 1100px) {
   .auth-grid { grid-template-columns: 1fr 320px; gap: 0 26px; }

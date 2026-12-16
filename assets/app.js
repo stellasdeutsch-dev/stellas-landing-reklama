@@ -282,17 +282,5 @@
     all('#buy, .foot').forEach(function (el) { eio.observe(el); });
   }
 
-  // встроенный браузер Instagram, Facebook, TikTok: Apple Pay там не работает
-  if (/Instagram|FBAN|FBAV|BytedanceWebview|musical_ly/i.test(navigator.userAgent) || /[?&]inapp=1/.test(location.search)) {
-    var w = document.createElement('div');
-    w.className = 'inapp';
-    w.innerHTML = '<p>' + S.inapp.text + '</p><button type="button">' + S.inapp.copy + '</button>';
-    root.prepend(w);
-    w.querySelector('button').addEventListener('click', function () {
-      var b = this;
-      navigator.clipboard && navigator.clipboard.writeText(location.href).then(function () { b.textContent = S.inapp.copied; });
-    });
-  }
-
   if (location.hash) { var t = document.getElementById(location.hash.slice(1)); if (t) t.scrollIntoView(); }
 })();

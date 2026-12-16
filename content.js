@@ -209,9 +209,5 @@ window.SITE = {
     paperball: { m: 'deco_paperball', alt: '' },
     eraser: { m: 'deco_eraser', alt: '' }
   },
-  bar: { text: 'Stellas A0-C1', price: 'Доступ навсегда', button: 'Получить доступ' },
-  inapp: {
-    text: 'Ты во встроенном браузере. Apple Pay здесь не работает: нажми <b>⋯</b> и выбери <b>“Открыть в браузере”</b>.',
-    copy: 'Скопировать ссылку', copied: 'Ссылка скопирована'
-  }
+  bar: { text: 'Stellas A0-C1', price: 'Доступ навсегда', button: 'Получить доступ' }
 };
