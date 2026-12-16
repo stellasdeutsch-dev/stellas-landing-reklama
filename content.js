@@ -166,7 +166,7 @@ window.SITE = {
       pay: [
         { icon: 'wallet', title: 'Из России', text: 'На странице оплаты Lava.top выбери рубли: карта российского банка или <b>СБП</b>.' },
         { icon: 'phone', title: 'Из Казахстана', text: 'Карта в евро. Для Kaspi Gold сначала включи: <b>Мой Банк → Kaspi Gold → Действия → Оплата в интернете</b>.' },
-        { icon: 'devices', title: 'Из Европы и других стран', text: 'Карта, <b>Apple Pay</b> или <b>PayPal</b>. Apple Pay не работает в браузере Instagram, открой страницу в Safari.' }
+        { icon: 'devices', title: 'Из Европы и других стран', text: 'Карта, <b>Apple Pay</b> или <b>PayPal</b>.' }
       ],
       alt: [
         { icon: 'chat', text: 'Помочь с оплатой в WhatsApp', href: 'WHATSAPP' },
