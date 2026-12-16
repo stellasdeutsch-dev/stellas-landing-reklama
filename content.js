@@ -10,13 +10,10 @@ window.SITE = {
   blocks: {
     hero: {
       type: 'hero',
-      statLeft: { big: '340+', small: 'гайдов A0-C1', icon: 'book' },
-      statRight: { big: '7500+', small: 'слов и фраз', icon: 'headset' },
-      top: { text: 'Забрать визуальный словарь', href: 'DICT', tag: 'Бесплатно в Telegram', icon: 'gift' },
-      title: 'Немецкий, с которым не теряешься <br>у врача и в Jobcenter',
-      textLeft: '<b>Для тех, кто переехал</b> или собирается в Германию и Австрию',
-      textRight: '<b>Объяснения на русском</b> и план на каждый день от A0 до C1',
-      button: { text: 'Получить доступ', href: 'BUY', tag: 'Платёж один раз', icon: 'cart' },
+      top: { text: 'Забрать словарь', href: 'DICT', tag: 'Бесплатно', icon: 'gift' },
+      title: 'Немецкий для врача <br>и Jobcenter',
+      sub: 'От A0 до C1, на русском',
+      button: { text: 'Получить доступ', href: 'BUY', icon: 'cart' },
       button2: { text: 'Что внутри', href: '#inside' },
       bg: { m: 'hero_bg', alt: '' },
       person: { m: 'phone_main', alt: 'Главная страница A0-A2 Stellas в Notion на телефоне' },

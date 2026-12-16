@@ -100,16 +100,12 @@ b { font-weight: 600; color: #4c4c4c; }
 .logo-ic { width: 24px; height: 24px; color: #fff; }
 .h1 { position: relative; z-index: 3; margin: 30px auto 0; max-width: 760px; font: 600 50px/1.24 var(--f-head); text-transform: uppercase; letter-spacing: -.3px; hyphens: manual;
   background: linear-gradient(90deg, var(--h1-1), var(--h1-2) 50%, var(--h1-1)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent; }
-.hero-stage { position: relative; width: 760px; max-width: 100%; height: 500px; margin: 22px auto 0; }
-.hero-txt { position: absolute; top: 4px; width: 200px; hyphens: manual; font-size: 13px; line-height: 1.5; color: #6c6c6c; z-index: 3; }
-.hero-txt b { color: #4d4d4d; }
-.hero-txt.l { right: calc(50% + 150px); text-align: right; }
-.hero-txt.r { left: calc(50% + 150px); text-align: left; }
+.hero-stage { position: relative; width: 760px; max-width: 100%; height: 548px; margin: 18px auto 0; }
 .hero-person { position: absolute; left: 50%; top: 2px; width: 252px; transform: translateX(-50%); z-index: 2; border-radius: 8px; object-fit: cover; object-position: 50% 30%; aspect-ratio: 3 / 4; height: auto; box-shadow: 0 12px 28px rgba(0,0,0,.14); }
 .hero-flank { position: absolute; z-index: 1; bottom: 30px; }
 .hero-flank.fl { left: 34px; width: 205px; }
 .hero-flank.fr { right: 50px; width: 168px; }
-.hero-ctas { position: absolute; left: 50%; bottom: 46px; transform: translateX(-50%); display: flex; align-items: center; z-index: 4; }
+.hero-ctas { position: absolute; left: 50%; bottom: 14px; transform: translateX(-50%); width: max-content; display: flex; align-items: center; z-index: 4; }
 .hero-ctas .btn { min-width: 288px; height: 68px; }
 .btn2 { position: relative; z-index: 1; margin-left: -8px; display: inline-flex; align-items: center; gap: 22px; height: 56px; padding: 0 20px 0 24px; border-radius: 0 6px 6px 0;
   background: var(--brown); color: #f6ead2; font: 500 11px/1.25 var(--f-body); letter-spacing: 1.4px; text-transform: uppercase; text-align: left; box-shadow: 0 10px 20px rgba(120, 90, 40, .25);
@@ -343,12 +339,10 @@ b { font-weight: 600; color: #4c4c4c; }
   .h1 { font-size: 27px; line-height: 1.3; margin-top: 26px; padding: 0 16px; }
   .h1 br { display: none; }
   .hero-stage { height: auto; margin-top: 16px; display: flex; flex-direction: column; align-items: center; padding: 0 16px; }
-  .hero-txt { position: static; width: auto; max-width: 340px; text-align: center !important; font-size: 15px; margin-bottom: 10px; }
-  .hero-txt.r { margin-bottom: 14px; }
   .hero-person { position: relative; left: auto; top: auto; transform: none; width: 240px; margin: 4px auto 0; }
   .hero-flank { bottom: 120px; }
-  .hero-flank.fl { left: -14px; width: 120px; }
-  .hero-flank.fr { right: -8px; width: 98px; }
+  .hero-flank.fl { left: 0; width: 112px; }
+  .hero-flank.fr { right: 0; width: 92px; }
   .hero-ctas { position: relative; left: auto; bottom: auto; transform: none; flex-direction: column; width: 100%; max-width: 340px; gap: 18px; margin-top: 30px; }
   .hero-ctas .btn-wrap, .hero-ctas .btn { width: 100%; min-width: 0; }
   .btn2 { margin: 0; border-radius: 6px; height: 46px; padding: 0 22px; background: rgba(162, 130, 81, .55); color: #fff; justify-content: center; gap: 12px; }
@@ -454,7 +448,7 @@ b { font-weight: 600; color: #4c4c4c; }
 @media (min-width: 1200px) {
   .prog-side { display: block; }
   .prog-side.l { width: 200px; left: calc(50% - 600px); top: 360px; transform: rotate(-6deg); }
-  .prog-side.r { width: 170px; right: calc(50% - 590px); top: 1180px; transform: rotate(5deg); }
+  .prog-side.r { width: 170px; right: calc(50% - 590px); bottom: 40px; transform: rotate(5deg); }
 }
 
 /* вопросы: иконка у вопроса и картинка */
@@ -605,10 +599,10 @@ a:focus-visible, button:focus-visible { outline: 3px solid var(--brown); outline
 .auth .h2 { white-space: normal; }
 .auth-grid { grid-template-columns: 1fr 420px; gap: 0 34px; }
 .auth-r { min-height: 0; align-self: center; }
-.devices { position: relative; z-index: 1; padding: 30px 0 60px; }
-.dev-mac { width: 100%; border-radius: 8px; box-shadow: 0 12px 28px rgba(0,0,0,.14); }
-.dev-phone { position: absolute; width: 27%; right: -2%; bottom: 0; filter: drop-shadow(0 12px 18px rgba(0,0,0,.25)); }
-.plates { position: relative; margin-top: -40px; min-height: 100px; }
+.devices { position: relative; z-index: 1; display: flex; align-items: flex-end; gap: 10px; padding: 30px 0 24px; }
+.dev-mac { flex: 1; min-width: 0; width: auto; filter: drop-shadow(0 12px 18px rgba(0,0,0,.2)); }
+.dev-phone { flex: none; width: 21%; filter: drop-shadow(0 12px 18px rgba(0,0,0,.25)); }
+.plates { position: relative; margin-top: 0; min-height: 100px; }
 .plates .plate { top: 0; left: 16px; }
 .plates .plate2 { top: 55px; left: 14px; }
 .plates .plate3 { top: 84px; left: 0; }
@@ -686,11 +680,10 @@ html:has(.lb[open]) { overflow: hidden; }
   .hero-top .btn { padding: 0 14px; gap: 10px; letter-spacing: .8px; font-size: 12.5px; }
   .hero .h1 { font-size: 29px; line-height: 1.24; margin-top: 22px; }
   .hero-stage { margin-top: 14px; }
-  .hero-txt { order: 1; }
-  .hero-txt.l { margin-bottom: 4px; }
   .hero-ctas { order: 2; margin-top: 12px; gap: 12px; }
   .hero-person.is-phone { order: 3; width: 200px; margin-top: 26px; }
   .hero-flank { bottom: 10px; }
+  .hero .hero-sub { padding: 0 16px; font-size: 15px; }
 
   .pain { padding: 56px 0; }
   .pain-grid { grid-template-columns: 1fr; gap: 28px; }
@@ -767,3 +760,18 @@ html:has(.lb[open]) { overflow: hidden; }
 .tag-under { bottom: -24px; }
 .prog .h2 { margin-bottom: 38px; }
 .prog-tab + .prog-side ~ .mods, .prog .mods { margin-top: 14px; }
+
+/* мокапы, картинки и видео в галерее видны целиком */
+.hero .hero-sub { margin-top: 8px; font-size: 17px; }
+.gal-grid .card .card-media { height: auto; aspect-ratio: 4 / 3; background: radial-gradient(circle at 50% 42%, var(--circle-1), var(--circle-2) 95%); }
+.gal-grid .card.tall .card-media { aspect-ratio: 3 / 4; }
+.gal-grid .card.big .card-media { aspect-ratio: var(--ar); }
+.gal-grid .card .gal-img, .gal-grid .card .vid video { object-fit: contain; object-position: 50% 50%; }
+.gal-grid .card:hover .gal-img { transform: none; }
+.card:hover .card-media { box-shadow: 0 16px 32px rgba(0,0,0,.2); }
+.card-media { transition: box-shadow .3s var(--ease); }
+@media (max-width: 760px) {
+  .hero .hero-sub { font-size: 15px; }
+  .gal-grid .card .card-media, .gal-grid .card.tall .card-media { aspect-ratio: var(--ar); }
+  .gal-grid .card.cut .card-media { aspect-ratio: 3 / 4; }
+}

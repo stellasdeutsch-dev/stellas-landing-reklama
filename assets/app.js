@@ -39,16 +39,11 @@
     return '<header id="top" class="sec hero bg-white">' +
       img(b.bg, 'hero-bg', true) +
       deco('pencil', 'd-hero-top float') +
-      '<div class="hero-strip">' +
-        '<div class="stat">' + icon(b.statLeft.icon, 'stat-ic') + '<b>' + b.statLeft.big + '</b><span>' + b.statLeft.small + '</span></div>' +
-        '<div class="logo-tab">' + logo() + '</div>' +
-        '<div class="stat">' + icon(b.statRight.icon, 'stat-ic') + '<b>' + b.statRight.big + '</b><span>' + b.statRight.small + '</span></div>' +
-      '</div>' +
+      '<div class="hero-strip"><div class="logo-tab">' + logo() + '</div></div>' +
       '<div class="hero-top">' + btn(b.top) + '</div>' +
       '<h1 class="h1 rv">' + b.title + '</h1>' +
+      '<p class="sub hero-sub rv">' + b.sub + '</p>' +
       '<div class="hero-stage">' +
-        '<p class="hero-txt l rv">' + b.textLeft + '</p>' +
-        '<p class="hero-txt r rv">' + b.textRight + '</p>' +
         img(b.left, 'hero-flank fl', true) + img(b.right, 'hero-flank fr', true) +
         img(b.person, 'hero-person is-phone', true) +
         '<div class="hero-ctas">' + btn(b.button) +
@@ -100,7 +95,7 @@
   R.gallery = function (b) {
     return sec('inside', b.bg, 'gal', '<div class="paws" aria-hidden="true"></div><div class="wrap">' + h2(b.title) + '<p class="sub rv">' + b.subtitle + '</p>' +
       '<div class="gal-grid">' + b.items.map(function (it, i) {
-        var media;
+        var media, sz = MEDIA[it.video || it.m];
         if (it.video) {
           var s = MEDIA[it.video];
           media = '<button class="vid" type="button" data-src="media/' + it.video + '.mp4" aria-label="Смотреть: ' + it.title + '"><img class="gal-img" src="media/' + it.video + '.jpg" width="' + s[0] + '" height="' + s[1] + '" alt="' + it.alt + '" loading="lazy" decoding="async"><span class="play">' + icon('play') + '</span></button>';
@@ -108,7 +103,7 @@
           media = '<button class="zoom" type="button" aria-label="Открыть крупно: ' + it.title + '">' + img(it, 'gal-img') + '</button>';
         }
         return '<figure class="card rv' + (i === 0 ? ' big' : '') + (it.tall ? ' tall' : '') + (it.cut ? ' cut' : '') + '"><span class="ribbon">' + it.tag + '</span>' +
-          '<div class="card-media">' + media + '</div><figcaption><b>' + it.title + '</b><small>' + it.sub + '</small></figcaption></figure>';
+          '<div class="card-media" style="--ar:' + sz[0] + '/' + sz[1] + '">' + media + '</div><figcaption><b>' + it.title + '</b><small>' + it.sub + '</small></figcaption></figure>';
       }).join('') + '</div></div>');
   };
 
