@@ -11,12 +11,12 @@ window.SITE = {
     hero: {
       type: 'hero',
       statLeft: { big: '340+', small: 'гайдов A0-C1', icon: 'book' },
-      statRight: { big: '30 €', small: 'один раз', icon: 'infinity' },
+      statRight: { big: '7500+', small: 'слов и фраз', icon: 'headset' },
       top: { text: 'Забрать визуальный словарь', href: 'DICT', tag: 'Бесплатно в Telegram', icon: 'gift' },
       title: 'Немецкий, с которым не теряешься <br>у врача и в Jobcenter',
       textLeft: '<b>Для тех, кто переехал</b> или собирается в Германию и Австрию',
       textRight: '<b>Объяснения на русском</b> и план на каждый день от A0 до C1',
-      button: { text: 'Получить доступ · 30 €', href: 'BUY', tag: 'Платёж один раз', icon: 'cart' },
+      button: { text: 'Получить доступ', href: 'BUY', tag: 'Платёж один раз', icon: 'cart' },
       button2: { text: 'Что внутри', href: '#inside' },
       bg: { m: 'hero_bg', alt: '' },
       person: { m: 'phone_main', alt: 'Главная страница A0-A2 Stellas в Notion на телефоне' },
@@ -45,7 +45,7 @@ window.SITE = {
         { img: { m: 'fmt_book', alt: 'Открытая книга' }, title: 'Открыть карту', text: 'Платформа в Notion. Открываешь дорожную карту и берёшь тему на сегодня.' },
         { img: { m: 'fmt_headphones', alt: 'Наушники' }, title: 'Говорить и проверять', text: 'Слушаешь, разыгрываешь ситуацию в Gemini, делаешь упражнение и смотришь ответы.' }
       ],
-      button: { text: 'Получить доступ · 30 €', href: 'BUY', icon: 'cart' }
+      button: { text: 'Получить доступ', href: 'BUY', icon: 'cart' }
     },
 
     audience: {
@@ -141,7 +141,7 @@ window.SITE = {
       factIcons: ['doc', 'headset', 'clipboard', 'briefcase', 'film'],
       price: { big: '30 €', small: 'один раз, доступ навсегда' },
       links: [
-        { icon: 'cart', text: 'Купить доступ · 30 €', href: 'BUY' },
+        { icon: 'cart', text: 'Купить доступ', href: 'BUY' },
         { icon: 'eye', text: 'Что внутри', href: '#inside' },
         { icon: 'wallet', text: 'Цена и оплата', href: '#levels' }
       ],
@@ -156,7 +156,7 @@ window.SITE = {
       subtitle: 'Один платёж 30 € открывает всё сразу: от A0 до C1 и экзамены. Без подписки',
       road: ['A0', 'A1', 'A2', 'B1', 'B2', 'C1'],
       price: { big: '30 €', small: 'всё вместе, один платёж' },
-      button: 'Всё вместе · 30 €', below: 'Доступ навсегда', resultWord: 'РЕЗУЛЬТАТ',
+      button: 'Всё вместе', below: 'Доступ навсегда', resultWord: 'РЕЗУЛЬТАТ',
       items: [
         { tag: 'С нуля', name: 'A0-A2', icon: 'sprout', desc: 'Если начинаешь с нуля <br>или знаешь пару фраз', points: ['<b>Дорожная карта на 28 недель</b>', 'Грамматика с видео и упражнениями', '46 жизненных ситуаций в Gemini', 'Немецкий для работы: 36 профессий', 'Слова с озвучкой и транскрипцией'], result: 'От первых букв до разговора у врача и в банке.' },
         { tag: 'Дальше', name: 'B1-C1', icon: 'trend', dark: true, desc: 'Если A2 уже есть <br>и хочется говорить свободнее', points: ['<b>Дорожная карта на 72 недели</b>', 'Грамматика B1, B2 и C1', '28 тем для устной части с ИИ', 'Три контрольные точки', 'Фильмы, книги и подкасты по уровню'], result: 'B1, B2 и C1 по шагам, без поиска материалов по всему интернету.' },
@@ -198,7 +198,7 @@ window.SITE = {
         { icon: 'infinity', text: 'Доступ навсегда' },
         { icon: 'devices', text: 'Телефон и ноутбук' }
       ],
-      button: { text: 'Получить доступ · 30 €', href: 'BUY', tag: 'Доступ навсегда', icon: 'cart' },
+      button: { text: 'Получить доступ', href: 'BUY', tag: 'Доступ навсегда', icon: 'cart' },
       photo: { m: 'person_cta', alt: 'Девушка занимается немецким за столом (стоковое фото)' }
     },
 
@@ -209,7 +209,7 @@ window.SITE = {
     paperball: { m: 'deco_paperball', alt: '' },
     eraser: { m: 'deco_eraser', alt: '' }
   },
-  bar: { text: 'Stellas A0-C1', price: '30 € один раз', button: 'Получить доступ' },
+  bar: { text: 'Stellas A0-C1', price: 'Доступ навсегда', button: 'Получить доступ' },
   inapp: {
     text: 'Ты во встроенном браузере. Apple Pay здесь не работает: нажми <b>⋯</b> и выбери <b>“Открыть в браузере”</b>.',
     copy: 'Скопировать ссылку', copied: 'Ссылка скопирована'
