@@ -772,3 +772,8 @@ html:has(.lb[open]) { overflow: hidden; }
 .dv-item figcaption small { font-size: 12px; line-height: 1.35; color: var(--muted); }
 @media (max-width: 760px) { .dev-sec { padding: 52px 0 60px; } .dv-grid { grid-template-columns: 1fr; gap: 26px; } }
 @media (prefers-reduced-motion: reduce) { .dv-item:hover { transform: none; } }
+
+/* эмодзи в заголовке карточки боли: по вертикальному центру строки, перенос текста не ломается */
+.pain-item .bubble { display: inline-flex; align-items: center; gap: 12px; }
+.pain-e { flex: none; font-size: 24px; line-height: 1; font-family: "Apple Color Emoji", "Segoe UI Emoji", "Noto Color Emoji", sans-serif; }
+.pain-q { min-width: 0; }
