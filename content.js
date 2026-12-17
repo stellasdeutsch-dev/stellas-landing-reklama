@@ -208,6 +208,5 @@ window.SITE = {
     pencil: { m: 'deco_pencil', alt: '' },
     paperball: { m: 'deco_paperball', alt: '' },
     eraser: { m: 'deco_eraser', alt: '' }
-  },
-  bar: { text: 'Stellas A0-C1', price: 'Доступ навсегда', button: 'Получить доступ' }
+  }
 };
