@@ -758,3 +758,17 @@ html:has(.lb[open]) { overflow: hidden; }
   .gal-grid .card .card-media, .gal-grid .card.tall .card-media { aspect-ratio: var(--ar); }
   .gal-grid .card.cut .card-media { aspect-ratio: 3 / 4; }
 }
+
+/* ---------- блок "Платформа на любом устройстве": макеты целиком, без обрезки ---------- */
+.dev-sec { padding: 70px 0 80px; }
+.dv-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 34px 28px; margin-top: 36px; align-items: center; }
+.dev-sec .wrap { width: min(1100px, calc(100% - 32px)); }
+.dv-item { margin: 0; text-align: center; transition: transform .3s var(--ease); }
+.dv-item:hover { transform: translateY(-4px); }
+.dv-img { width: 100%; height: auto; border-radius: 14px; box-shadow: 0 10px 26px rgba(0, 0, 0, .12); transition: box-shadow .3s var(--ease); }
+.dv-item:hover .dv-img { box-shadow: 0 16px 32px rgba(0, 0, 0, .2); }
+.dv-item figcaption { display: flex; flex-direction: column; gap: 2px; padding: 10px 6px 0; }
+.dv-item figcaption b { font: 600 15px/1.3 var(--f-body); color: var(--ink); }
+.dv-item figcaption small { font-size: 12px; line-height: 1.35; color: var(--muted); }
+@media (max-width: 760px) { .dev-sec { padding: 52px 0 60px; } .dv-grid { grid-template-columns: 1fr; gap: 26px; } }
+@media (prefers-reduced-motion: reduce) { .dv-item:hover { transform: none; } }

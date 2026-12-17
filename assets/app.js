@@ -107,6 +107,13 @@
       }).join('') + '</div></div>');
   };
 
+  R.devices = function (b, key) {
+    return sec(key, b.bg, 'dev-sec', '<div class="wrap">' + h2(b.title) + '<p class="sub rv">' + b.subtitle + '</p>' +
+      '<div class="dv-grid">' + b.items.map(function (it) {
+        return '<figure class="dv-item rv">' + img(it, 'dv-img') + '<figcaption><b>' + it.title + '</b><small>' + it.sub + '</small></figcaption></figure>';
+      }).join('') + '</div>' + (b.button ? '<div class="mid-cta">' + btn(b.button) + '</div>' : '') + '</div>');
+  };
+
   R.reviews = function (b) {
     return sec('reviews', b.bg, 'rev', '<div class="wrap">' + h2(b.title) + '<p class="sub rv">' + b.subtitle + '</p>' +
       '<blockquote class="rev-quote rv"><p>“' + b.quote + '”</p><cite>' + b.quoteBy + '</cite></blockquote>' +
@@ -184,7 +191,7 @@
     }, { rootMargin: '0px 0px -8% 0px' });
     all('.rv').forEach(function (el) { rio.observe(el); });
   }
-  all('.aud-grid, .fmt-grid, .gal-grid, .tar-grid, .faq-list, .cta-chips, .mods, .pain-list, .pay-grid').forEach(function (g) {
+  all('.aud-grid, .fmt-grid, .gal-grid, .dv-grid, .tar-grid, .faq-list, .cta-chips, .mods, .pain-list, .pay-grid').forEach(function (g) {
     var k = 0;
     [].forEach.call(g.children, function (c) { if (c.classList.contains('rv') && !c.classList.contains('mods-line')) { c.style.setProperty('--d', (k % 4) * 80 + 'ms'); k++; } });
   });

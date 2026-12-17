@@ -6,7 +6,7 @@ window.SITE = {
     dictionary: 'https://t.me/stellas_d/48'
   },
   brand: { a: 'STELLAS', b: 'DEUTSCH', icon: 'bubble' },
-  pages: ['hero', 'problem', 'steps', 'audience', 'program', 'gallery', 'reviews', 'about', 'price', 'faq', 'end', 'footer'],
+  pages: ['hero', 'problem', 'steps', 'audience', 'program', 'gallery', 'devices', 'reviews', 'about', 'price', 'faq', 'end', 'footer'],
   blocks: {
     hero: {
       type: 'hero',
@@ -92,6 +92,19 @@ window.SITE = {
         { m: 'n_roadmap', alt: 'Дорожная карта B1-C1 на планшете', tag: 'B1-C1', title: 'Дорожная карта', sub: 'Сроки и нагрузка по неделям' },
         { m: 'g_builder', alt: 'Конструктор немецкой фразы из слов', tag: 'Тест', title: 'Собери фразу', sub: 'Порядок слов на практике' }
       ]
+    },
+
+    devices: {
+      type: 'devices', bg: 'cream',
+      title: 'Платформа на любом устройстве',
+      subtitle: 'Она в Notion: открывай на телефоне, планшете или ноутбуке, всё на месте',
+      items: [
+        { m: 'dev_macbook', alt: 'Платформа на ноутбуке: подборки ресурсов и навигация', title: 'На ноутбуке', sub: 'Подборки ресурсов, навигация и дорожная карта на одном экране' },
+        { m: 'dev_ipads', alt: 'Платформа на планшетах: дорожная карта, лексика и уровни', title: 'На планшете', sub: 'Дорожные карты, лексика и грамматика крупно' },
+        { m: 'dev_phones_row', alt: 'Платформа на четырёх телефонах: лексика, грамматика и уровни', title: 'На телефоне', sub: 'Лексика, грамматика и уровни A0-A2 и B1-C1' },
+        { m: 'dev_phones_mix', alt: 'Платформа на телефонах: новая лексика, дорожная карта, карточки', title: 'Всё под рукой', sub: 'Новая лексика, интервальные карточки и дорожная карта' }
+      ],
+      button: { text: 'Получить доступ', href: 'BUY', icon: 'cart' }
     },
 
     reviews: {
